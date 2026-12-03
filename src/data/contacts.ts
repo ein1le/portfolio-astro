@@ -58,7 +58,7 @@ export const contacts: Contact[] = [
   },
   {
     // Amazon.com Inc., Apache License 2.0, via Wikimedia Commons
-    title: 'Amazon Builder',
+    title: 'AWS',
     subtitle: 'ein1le',
     link: 'https://builder.aws.com/community/@ein1le',
     img: awsLogo,

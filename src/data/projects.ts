@@ -8,6 +8,9 @@ import orchidLogo from '../assets/projects/orchid.svg';
 import nightsImage from '../icons/nights.jpg';
 import gamesImage from '../icons/games.jpg';
 import ssoImage from '../icons/sso.jpg';
+import qtePlatformImage from '../icons/qteplatform.jpg';
+import saccImage from '../icons/sacc.png';
+import btsImage from '../icons/bts.jpg';
 
 const samaggiLogo =
   'https://media.licdn.com/dms/image/v2/D560BAQEnTdiqjmoy2Q/company-logo_200_200/B56ZYPStEjHQAI-/0/1744013284616/samaggi_samagom_logo?e=2147483647&v=beta&t=lhdOV0RiPzPBxLll2Pme17qpbZjVeT1z9eo81wRhaTU';
@@ -21,7 +24,7 @@ export interface ProjectEntry {
   title: string;
   description: string;
   information: string;
-  status: ProjectStatus;
+  status?: ProjectStatus;
   languages: string[];
   contributors: string[];
   image?: string;
@@ -37,7 +40,6 @@ export const projects: ProjectEntry[] = [
     description: 'CRM and digital infrastructure overhaul for the UKSSC.',
     information:
       'Led a revamp of the UKSSC digital infrastructure, including a new public site built on Wix Velo and a Firebase-backed CRM. The goal was to centralise membership data, automate communications, and better support event workflows for the committee.',
-    status: 'Ongoing',
     languages: ['Wix', 'Firebase', 'JavaScript'],
     contributors: ['Jaslyn Leong', 'Timothy Low'],
     image: orchidLogo.src,
@@ -49,7 +51,6 @@ export const projects: ProjectEntry[] = [
     title: 'Samaggi SSO',
     description: '',
     information: '',
-    status: 'Ongoing',
     languages: [],
     contributors: [],
     image: ssoImage,
@@ -61,7 +62,6 @@ export const projects: ProjectEntry[] = [
     title: 'Samaggi Games Scoreboard',
     description: '',
     information: '',
-    status: 'Ongoing',
     languages: [],
     contributors: [],
     image: gamesImage,
@@ -73,9 +73,9 @@ export const projects: ProjectEntry[] = [
     title: 'Samaggi CFAS',
     description: '',
     information: '',
-    status: 'Ongoing',
     languages: [],
     contributors: [],
+    image: saccImage,
     organisation: samaggiLogo,
     demo: 'https://sacc.samaggisamagom.com/cfas/hub/sign-in?nav=%2Fcfas%2Fhub%2Fhome',
   },
@@ -84,7 +84,6 @@ export const projects: ProjectEntry[] = [
     title: 'Samaggi Postix',
     description: '',
     information: '',
-    status: 'Ongoing',
     languages: [],
     contributors: [],
     image: nightsImage,
@@ -99,6 +98,7 @@ export const projects: ProjectEntry[] = [
     status: 'Ongoing',
     languages: [],
     contributors: [],
+    image: qtePlatformImage,
     organisation: qteLogo,
     demo: 'https://queenstowerexchange.com',
   },
@@ -113,5 +113,15 @@ export const projects: ProjectEntry[] = [
     contributors: [],
     organisation: consultingLogo,
     demo: 'https://180connect.vercel.app',
+  },
+  {
+    id: 11,
+    title: 'Bristol Trading Society Platform',
+    description: '',
+    information: '',
+    languages: [],
+    contributors: [],
+    image: btsImage,
+    demo: 'https://bristoltradingsoc.co.uk',
   },
 ];

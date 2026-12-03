@@ -30,6 +30,7 @@ import kafkaLogo from '../icons/kafka.png?url';
 import seleniumLogo from '../icons/selenium.png?url';
 import awsLogo from '../icons/aws.png?url';
 import gcpLogo from '../icons/google-cloud.png?url';
+import frappeLogo from '../icons/frappe.jpg?url';
 import databricksLogo from '../icons/databricks.png?url';
 import kubernetesLogo from '../icons/kubernetes.png?url';
 import redisLogo from '../icons/redis.png?url';
@@ -462,6 +463,11 @@ export const stackGroups: StackGroup[] = [
         logo: gcpLogo,
         description: 'GCE, GKE, Firestore, BigQuery, Dataflow, and Vertex AI for scalable data and ML workloads.',
       },
+      {
+        name: 'Frappe Cloud',
+        logo: frappeLogo,
+        description: 'Managed hosting platform for deploying and operating Frappe applications.',
+      },
     ],
   },
   {
@@ -645,10 +651,8 @@ export const stackGroups: StackGroup[] = [
     minor: [
       {
         name: 'AMPL',
-        logo:,
-        description: 'Optimisation engine'
-
-      }
+        description: 'Optimisation engine',
+      },
       {
         name: 'Robotic Simulation',
         logo: gazeboLogo,

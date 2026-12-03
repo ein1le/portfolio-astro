@@ -220,10 +220,10 @@ function setupPdfLinks() {
     const trigger = target.closest('[data-pdf-load]');
     if (!trigger) return;
 
-    event.preventDefault();
-
-    const url = trigger.getAttribute('data-pdf-url');
+    const url = trigger.getAttribute('data-pdf-url')?.trim();
     if (!url) return;
+
+    event.preventDefault();
 
     const meta = {
       title: trigger.getAttribute('data-pdf-title'),
