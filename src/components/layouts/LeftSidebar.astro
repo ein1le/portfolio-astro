@@ -36,7 +36,7 @@ import cvPdf from '../../assets/CV_Wishawin_Lertnawapan.pdf?url';
       Business Analytics student and recent Engineering graduate, seeking client-facing applied data roles. Semi-professional dancer and choreographer. Does a little bit of everything to keep life interesting!
     </p>
 
-    <div class="mt-2 flex w-full flex-col gap-3">
+    <div class="mt-2 grid w-full grid-cols-2 gap-3">
       {contacts
         .filter((contact) => contact.title !== 'Email' && contact.title !== 'Phone')
         .map((contact) => (
@@ -45,6 +45,7 @@ import cvPdf from '../../assets/CV_Wishawin_Lertnawapan.pdf?url';
             subtitle={contact.subtitle}
             href={contact.link}
             icon={contact.icon}
+            img={contact.img}
           />
         ))}
     </div>

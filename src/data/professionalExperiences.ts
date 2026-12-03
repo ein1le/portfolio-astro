@@ -86,26 +86,28 @@ export const professionalExperiences: ProfessionalExperience[] = [
     logo: 'https://media.licdn.com/dms/image/v2/D4E0BAQEmM65fnC4_ig/company-logo_200_200/B4EZg3rULZGcAU-/0/1753280758903?e=2147483647&v=beta&t=KnI5fxa-dSa-9upPnTteTZGSPa1lJf2YMPjE1_a1yW8',
   },
   {
-    title: 'University of Bristol Intelligent Systems Laboratory' ,
-    role: 'Graduate Researcher, Bristol ISL',
-    organisation: 'AIML and MaVI Group',
-    dates: 'Jun 2025 – Dec 2025',
+    title: 'University of Bristol',
+    role: 'Research Positions',
+    organisation: 'Intelligent Systems Laboratory',
+    dates: 'Jan 2025 - Nov 2025',
     location: 'Bristol, UK',
     type: 'Researcher',
     description: '',
     skills: [],
     logo: 'https://avatars.githubusercontent.com/u/26741813?s=200&v=4',
-  },
-  {
-    title: 'University of Bristol School of Civil, Aerospace and Design Engineering',
-    role: 'Undergraduate Researcher, School of CADE',
-    organisation: 'School of Civil, Aerospace, and Design Engineering',
-    dates: 'Jan 2025 – Aug 2025',
-    location: 'Bristol, UK',
-    type: 'Researcher',
-    description: '',
-    skills: [],
-    logo:'https://media.licdn.com/dms/image/v2/D4D0BAQGXfzqLhIzlBw/company-logo_200_200/company-logo_200_200/0/1721832673455?e=2147483647&v=beta&t=O5hrJl4QIdUWusDrZ3tcFsay7W96oc6-qYqodzMb4OU',
+    subroles: [
+      {
+        role: 'Graduate Researcher',
+        dates: 'Jul 2025 - Nov 2025',
+        description:
+          'Bristol Intelligent Systems Laboratory (ISL) Research Group, Collective Dynamics & Machine Learning and Computer Vision (MaVI) Laboratory',
+      },
+      {
+        role: 'Undergraduate Researcher',
+        dates: 'Jan 2025 - Aug 2025',
+        description: 'School of Civil, Aerospace and Design Engineering (CADE)',
+      },
+    ],
   },
   {
     title: 'KKP Financial Group',

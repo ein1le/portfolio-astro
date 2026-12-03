@@ -3,10 +3,16 @@
 
 import mssaLogo from '../assets/extra/MSSA.jpg';
 import uksscLogo from '../assets/extra/ukssc.png';
+import qteLogo from '../assets/extra/qte.jpg';
 import orchidLogo from '../assets/projects/orchid.svg';
+import nightsImage from '../icons/nights.jpg';
+import gamesImage from '../icons/games.jpg';
+import ssoImage from '../icons/sso.jpg';
 
 const samaggiLogo =
   'https://media.licdn.com/dms/image/v2/D560BAQEnTdiqjmoy2Q/company-logo_200_200/B56ZYPStEjHQAI-/0/1744013284616/samaggi_samagom_logo?e=2147483647&v=beta&t=lhdOV0RiPzPBxLll2Pme17qpbZjVeT1z9eo81wRhaTU';
+const consultingLogo =
+  'https://media.licdn.com/dms/image/v2/D4E0BAQFhdigFNPnE_Q/company-logo_200_200/company-logo_200_200/0/1689965358745?e=2147483647&v=beta&t=7SjXC89btQQf_mlZS3FGe-jQ_FqL3oRcPDGDdiqqhvc';
 
 export type ProjectStatus = 'In development' | 'Ongoing' | 'Completed' | 'Archived';
 
@@ -46,6 +52,7 @@ export const projects: ProjectEntry[] = [
     status: 'Ongoing',
     languages: [],
     contributors: [],
+    image: ssoImage,
     organisation: samaggiLogo,
     demo: 'https://staff-portal.samaggisamagom.com/sign-in',
   },
@@ -57,6 +64,7 @@ export const projects: ProjectEntry[] = [
     status: 'Ongoing',
     languages: [],
     contributors: [],
+    image: gamesImage,
     organisation: samaggiLogo,
     demo: 'https://games-signup.samaggisamagom.com',
   },
@@ -79,7 +87,31 @@ export const projects: ProjectEntry[] = [
     status: 'Ongoing',
     languages: [],
     contributors: [],
+    image: nightsImage,
     organisation: samaggiLogo,
     demo: 'https://tickets.samaggisamagom.com',
-  }
+  },
+  {
+    id: 9,
+    title: 'Queens Tower Exchange Platform',
+    description: '',
+    information: '',
+    status: 'Ongoing',
+    languages: [],
+    contributors: [],
+    organisation: qteLogo,
+    demo: 'https://queenstowerexchange.com',
+  },
+  {
+    id: 10,
+    title: '180Connect',
+    description:
+      'Platform to support digital transformation and data centralisation for UK based 180 DC branches.',
+    information: '',
+    status: 'Ongoing',
+    languages: [],
+    contributors: [],
+    organisation: consultingLogo,
+    demo: 'https://180connect.vercel.app',
+  },
 ];

@@ -644,6 +644,12 @@ export const stackGroups: StackGroup[] = [
     ],
     minor: [
       {
+        name: 'AMPL',
+        logo:,
+        description: 'Optimisation engine'
+
+      }
+      {
         name: 'Robotic Simulation',
         logo: gazeboLogo,
         description: 'Robot Operating System, WeBots, and Gazebo.',

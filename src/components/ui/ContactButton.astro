@@ -10,6 +10,7 @@ interface Props {
   subtitle?: string;
   href?: string;
   icon?: string;
+  img?: string;
 }
 
 const {
@@ -17,6 +18,7 @@ const {
   subtitle = 'Get in touch',
   href,
   icon,
+  img,
 } = Astro.props;
 
 const baseClasses =
@@ -27,10 +29,12 @@ const iconName = icon ? getIconName(icon as any) : getIconName('envelope');
 
 {href ? (
   <a href={href} target="_blank" rel="noreferrer" class={baseClasses}>
-    <span
-      class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-purple-200"
-    >
-      <Icon name={iconName} class="h-3.5 w-3.5" />
+    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-purple-200">
+      {img ? (
+        <img src={img} alt="" class="h-4 w-4 object-contain" />
+      ) : (
+        <Icon name={iconName} class="h-3.5 w-3.5" />
+      )}
     </span>
 
     <span class="flex min-w-0 flex-col">
@@ -42,10 +46,12 @@ const iconName = icon ? getIconName(icon as any) : getIconName('envelope');
   </a>
 ) : (
   <button type="button" class={baseClasses}>
-    <span
-      class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-purple-200"
-    >
-      <Icon name={iconName} class="h-3.5 w-3.5" />
+    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-purple-200">
+      {img ? (
+        <img src={img} alt="" class="h-4 w-4 object-contain" />
+      ) : (
+        <Icon name={iconName} class="h-3.5 w-3.5" />
+      )}
     </span>
 
     <span class="flex min-w-0 flex-col">

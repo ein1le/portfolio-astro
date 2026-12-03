@@ -62,14 +62,23 @@ export const educationEntries: EducationEntry[] = [
     image: imperialLogo,
     modules: {
       'Core Modules': [
-        'Data Structures and Algorithms',
-        'Data Wrangling and Visualisation',
-        'Deep Learning and Generative AI',
         'Fundamentals of Database Technologies',
+        'Data Structures and Algorithms',
+        'Optimisation and Decision Models',
+        'Deep Learning and Generative AI',
         'Machine Learning',
-        'Maths & Statistics Foundations for Data Analytics',
-        'Statistics and Econometrics'
-      ]
+        'Statistics and Econometrics',
+        'Analytics in Business Capstone',
+        'Mathematics and Statistics Foundations',
+      ],
+      Electives: [
+        'Networks: Science, Markets, and Optimisation',
+        'Advanced Machine Learning',
+        'Text Analysis for Business',
+        'Analytics for Digital Marketing and Platforms',
+        'Financial Analytics',
+        'Adaptive AI: Learning-Powered Decision Making in Practice',
+      ],
     },
     publications: [],
     awards: [],

@@ -56,4 +56,20 @@ export const contacts: Contact[] = [
     img: '',
     icon: 'coding-language',
   },
+  {
+    // Amazon.com Inc., Apache License 2.0, via Wikimedia Commons
+    title: 'Amazon Builder',
+    subtitle: 'ein1le',
+    link: 'https://builder.aws.com/community/@ein1le',
+    img: awsLogo,
+  },
+  {
+    title: 'Luma',
+    subtitle: 'ein1le',
+    link: 'https://luma.com/user/usr-L1XKsKA57pGwHoC',
+    img: '',
+    icon: 'star',
+  },
 ];
+import awsLogo from '../icons/aws.png?url';
+
